@@ -1,0 +1,1 @@
+NOVA photo edition. Open index.html. Product photos are remote Unsplash references and require internet access. URLs and exact product matches have not been verified; replace with your own licensed images for production. Sample catalogue and prices, no payment backend. Cart and wishlist are local.
